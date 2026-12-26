@@ -1,13 +1,13 @@
-<h1 align="center">Hi, I'm Dhanush 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Dhanush%20Padayana%20Jayant&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=M.Tech%20ECE%20%40%20IIT%20Bhilai%20%C2%B7%20B.Tech%20CSE%20(Data%20Science)&descSize=17&descAlignY=58" alt="Dhanush Padayana Jayant" width="100%">
 
 <p align="center">
-  <b>M.Tech ECE @ IIT Bhilai · B.Tech CSE (Data Science)</b><br>
-  Machine learning for 5G mmWave networks
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Machine+Learning+for+5G+mmWave+Networks;Python+%7C+Data+Science+%7C+Predictive+Modelling;28+GHz+antenna+arrays+%2B+Random+Forest;Looking+for+Data+Science+and+ML+roles" alt="Typing animation">
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dhanush-padayana-jayant"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Bangalore%2C%20India-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bangalore, India">
+  <img src="https://img.shields.io/badge/Bangalore%2C%20India-E4405F?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bangalore, India">
+  <img src="https://img.shields.io/badge/IIT%20Bhilai-8A2BE2?style=for-the-badge" alt="IIT Bhilai">
   <img src="https://img.shields.io/badge/Open%20to-Data%20Science%20%26%20ML%20roles-2EA44F?style=for-the-badge" alt="Open to Data Science and ML roles">
 </p>
 
@@ -26,21 +26,26 @@
 
 A Python Monte Carlo simulator for 5G base-station antenna arrays, plus machine-learning models that predict the downlink SINR directly, so each new design does not need a fresh simulation.
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Random%20Forest-0.68%25%20nRMSE-2EA44F?style=for-the-badge" alt="Random Forest 0.68% nRMSE">
+  <img src="https://img.shields.io/badge/Linear%20Regression-1.51%25%20nRMSE-F7931E?style=for-the-badge" alt="Linear Regression 1.51% nRMSE">
+  <img src="https://img.shields.io/badge/Dataset-1.58M%20records-0A66C2?style=for-the-badge" alt="1.58M records">
+  <img src="https://img.shields.io/badge/Designs-80%20array%20configs-8A2BE2?style=for-the-badge" alt="80 array configurations">
+</p>
+
 | Model | nRMSE | RMSE | R² |
 |---|---|---|---|
 | Random Forest | 0.68% | 0.24 dB | 0.9990 |
 | Linear Regression | 1.51% | 0.52 dB | 0.9949 |
 
-About 1.58 million simulation records across 80 antenna-array configurations, evaluated on a held-out 70/30 split.
+Evaluated on a held-out 70/30 split.
 
 ## 🛠️ Tech
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-![Git](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,numpy,pandas,sklearn,latex,git,github,c,cpp,js,html,css&perline=12" alt="Tech stack">
+</p>
 
 **Focus areas:** machine learning · predictive modelling · 5G / mmWave · antenna arrays · signal processing
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" alt="" width="100%">
