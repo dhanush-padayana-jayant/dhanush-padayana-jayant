@@ -43,7 +43,13 @@ Evaluated on a held-out 70/30 split.
 ## 🛠️ Tech
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,numpy,pandas,sklearn,latex,git,github,c,cpp,js,html,css&perline=12" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=py,sklearn,latex,git,github,c,cpp,js,html,css&perline=10" alt="Tech stack">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib">
 </p>
 
 **Focus areas:** machine learning · predictive modelling · 5G / mmWave · antenna arrays · signal processing
