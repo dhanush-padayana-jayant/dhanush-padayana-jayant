@@ -54,4 +54,24 @@ Evaluated on a held-out 70/30 split.
 
 **Focus areas:** machine learning · predictive modelling · 5G / mmWave · antenna arrays · signal processing
 
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dhanush-padayana-jayant&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanush-padayana-jayant&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=dhanush-padayana-jayant&theme=tokyonight&hide_border=true" alt="GitHub streak">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=dhanush-padayana-jayant&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dhanush-padayana-jayant&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="Profile views">
+</p>
+
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" alt="" width="100%">
