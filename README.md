@@ -17,7 +17,7 @@
 
 - 🎓 M.Tech in Electronics and Communication Engineering at **IIT Bhilai**, thesis supervised by Dr. Aditya Singh
 - 📡 Thesis: **ML-based SINR emulation for 28 GHz 5G base-station antenna arrays**
-- 🐍 Python is my main language; I also have basic C, C++, JavaScript, SQL, HTML and CSS
+- 🐍 Python is my main language; SQL analytics with CTEs and window functions
 - 💼 Looking for data science and machine learning roles
 
 ## 🚀 Featured project
