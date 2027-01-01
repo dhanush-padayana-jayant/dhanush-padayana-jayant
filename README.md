@@ -17,22 +17,12 @@
 
 ## 🧑‍💻 About me
 
-```python
-class Dhanush:
-    role = "M.Tech ECE @ IIT Bhilai · ML for wireless networks & data science"
-    education = ["M.Tech, Electronics & Communication Engineering, IIT Bhilai (2024-26)",
-                 "B.Tech, CSE (Data Science), Presidency University (2020-24)"]
-    location = "Bengaluru, India 🇮🇳"
-    supervisor = "Dr. Aditya Singh"
-
-    research = [
-        "ML surrogates for 28 GHz mmWave antenna-array SINR",
-        "CSI feedback compression on 3GPP CDL channels (NVIDIA Sionna, PyTorch)",
-        "Forecasting, anomaly detection and energy saving for O-RAN cells",
-    ]
-    languages = ["Python (main)", "SQL (CTEs, window functions)", "C / C++ / JS (basic)"]
-    open_to = "Wireless AI/ML R&D · ML engineer · data science roles (India)"
-```
+- 🎓 **M.Tech, Electronics & Communication Engineering** at **IIT Bhilai** (2024 – 2026), thesis supervised by Dr. Aditya Singh
+- 🎓 **B.Tech, Computer Science (Data Science)** at Presidency University (2020 – 2024)
+- 📍 Based in **Bengaluru, India**
+- 📡 **What I work on:** ML models for 28 GHz mmWave antenna arrays, CSI feedback compression (NVIDIA Sionna, PyTorch), and forecasting plus anomaly detection for O-RAN energy saving
+- 🐍 **Languages:** Python (main), SQL (CTEs and window functions), basic C / C++ / JavaScript
+- 💼 **Open to:** wireless AI/ML R&D, machine learning engineer and data science roles in India
 
 ## 🔬 Featured projects
 
